@@ -7,3 +7,4 @@
 6. [Day 5 (May 20)](https://github.com/erican6/wordly/wiki/May-20-2020)
 7. [Day 6 (May 23)](https://github.com/erican6/word.ly/wiki/May-23-2020)
 8. [Day 7 (May 24)](https://github.com/erican6/word.ly/wiki/May-24-2020)
+9. [Day 8 (May 26)](https://github.com/erican6/word.ly/wiki/May-26-2020)
